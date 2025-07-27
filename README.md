@@ -4,8 +4,6 @@ This project simulates a radiation event logging system using an FPGA. It uses V
 
 > ✅ This version is a **simulation-only submission**. No hardware testing was conducted.
 
----
-
 ## 🧠 System Overview
 
 The system monitors radiation-like pulses (simulated), logs each 1-second window's count alongside a timestamp to EEPROM, and transmits these log entries (4 bytes each) to a PC via UART.
@@ -17,8 +15,6 @@ The system monitors radiation-like pulses (simulated), logs each 1-second window
 - **UART Transmitter**: Sends log entries back to host
 - **Verilog FSMs**: Control all operations
 
----
-
 ## 📦 Simulation-Only Features
 
 | Feature                  | Included |
@@ -29,8 +25,6 @@ The system monitors radiation-like pulses (simulated), logs each 1-second window
 | UART output of data        | ✅      |
 | PCB Schematic & Layout     | ✅ (KiCad) |
 | Real Geiger hardware       | ❌      |
-
----
 
 ## 🗂 Project Structure
 
