@@ -87,7 +87,7 @@ Byte	Meaning
 4	Count low byte
 
 ## 💻 UART Python Reader
-
+```python
 import serial, struct
 
 ser = serial.Serial("COM4", 9600, timeout=1)
@@ -98,7 +98,7 @@ while True:
         ts, count = struct.unpack(">HH", raw)
         print(f"Timestamp: {ts}, Count: {count}")
 Requires: pip install pyserial
-
+```
 ## 📋 Deliverables Summary
 Component	Status
 Verilog modules	✅ Complete
