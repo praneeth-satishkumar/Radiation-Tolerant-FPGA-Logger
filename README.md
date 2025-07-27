@@ -53,7 +53,7 @@ The system monitors radiation-like pulses (simulated), logs each 1-second window
 ```
 
 ## 🧩 System Architecture
-![Block Diagram](./docs/Block Diagram.png)
+![Block Diagram](docs/Block Diagram.png)
 
 ## 🛠 PCB Schematic and Layout (KiCad)
 Although this submission is simulation-only, a complete PCB design has been created for future fabrication.
