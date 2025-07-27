@@ -61,7 +61,7 @@ Although this submission is simulation-only, a complete PCB design has been crea
 ## 🧷 Full Schematic
 ![Schematic](pcb/Radiation-Logger-PCB-Schematic.png)
 
-🖨 4-Layer PCB Layout
+## 🖨 4-Layer PCB Layout
 ![PCB Layout](pcb/Radiation-Logger-PCB-Design.png)
 
 ## 🧪 Simulation Instructions
